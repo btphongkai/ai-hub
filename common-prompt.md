@@ -15,6 +15,8 @@ Accountability of Head of Department or Middle manager:
 - Create the structure of claude code files in this project. Do it step by step so that I can understand and confirm every change you make.
   Ask me questions to understand my request when needed.
 
+- Go through CLAUDE.md , README.md and your memory, then identify anything that can be removed, simplified, or consolidated without negatively impacting AI effectiveness, output quality, consistency, maintainability, or development productivity. Focus on eliminating redundant instructions, duplicated rules, overlapping workflows, excessive context, outdated guidance, and low-value constraints while preserving all information that materially improves AI-assisted development. For each recommendation, explain why it is safe to remove and describe any potential trade-offs.
+
 ### Critical Review Mode
 ```md
 # Critical Review Mode
